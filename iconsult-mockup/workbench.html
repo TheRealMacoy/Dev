@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Screening workbench – Review queue</title>
+<link rel="icon" href="assets/iconsult-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F2F5F9}
+a{color:#38567F}a:hover{color:#0B1119}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{padding:14px 18px;border-bottom:1px solid #E8EEF4;vertical-align:middle}
+.t thead th{font-size:13px;font-weight:600;color:#3E4C5C;background:#F2F5F9;text-transform:uppercase;letter-spacing:0.04em}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:none}
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1)}
+a{transition:color 150ms ease}
+.press{transition:transform 160ms var(--ease-out),opacity 150ms ease,background-color 150ms ease,border-color 150ms ease}
+.press:active{transform:scale(0.97)}
+.chip{transition:background-color 150ms ease,color 150ms ease,border-color 150ms ease,transform 160ms var(--ease-out)}
+.chip:active{transform:scale(0.97)}
+.arr{display:inline-block;transition:transform 200ms var(--ease-out)}
+:focus-visible{outline:2px solid #38567F;outline-offset:3px}
+header :focus-visible,footer :focus-visible,.on-dark :focus-visible{outline-color:#F2F5F9}
+input,select,textarea{transition:border-color 150ms ease,box-shadow 150ms ease}
+input:not([type=checkbox]):focus,select:focus,textarea:focus{outline:none;border-color:#38567F !important;box-shadow:0 0 0 3px rgba(56,86,127,0.2)}
+@media (hover:hover) and (pointer:fine){
+.press:hover{opacity:0.88}
+header nav a:hover,header a[href]:not(.press):hover,footer a:hover{color:#FFFFFF !important}
+a:hover .arr{transform:translateX(3px)}
+}
+header nav a[aria-current=page]{color:#FFFFFF !important;box-shadow:inset 0 -2px 0 #FFFFFF}
+.rise{animation:rise 560ms var(--ease-out) var(--d,0ms) backwards}
+.rise-s{animation:rise-s 480ms var(--ease-out) var(--d,0ms) backwards}
+.fade-in{animation:fade 400ms ease var(--d,0ms) backwards}
+.enter{animation:enter 320ms var(--ease-out) var(--d,0ms) backwards}
+.reveal{animation:reveal 640ms var(--ease-in-out) var(--d,0ms) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes rise-s{from{opacity:0;transform:translateY(6px)}}
+@keyframes enter{from{opacity:0;transform:translateY(8px) scale(0.98)}}
+@keyframes reveal{from{clip-path:inset(0 100% 0 0)}}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+.rise,.rise-s,.enter,.fade-in{animation:fade 200ms ease backwards}
+.reveal{animation:none}
+.press:active,.chip:active{transform:none}
+a:hover .arr{transform:none}
+}
+</style>
+</head>
+<body>
+<div style="font-family: 'Montserrat', system-ui, sans-serif; color: #0E1620; background: #F2F5F9; min-height: 100vh">
+<header style="background: #141C26; color: #F2F5F9">
+<div style="max-width: 1320px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
+<div style="display: flex; align-items: center; gap: 10px; font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 18px">
+<img src="assets/iconsult-logo.png" alt="iConsult Africa" style="height: 36px; width: auto; display: block">
+<span>Screening workbench</span>
+<span style="font-family: 'Montserrat', system-ui, sans-serif; font-size: 12px; font-weight: 600; background: #2A3A4A; color: #F2F5F9; padding: 3px 8px; border-radius: 2px">Internal · MFA</span>
+</div>
+<nav aria-label="Workbench" style="display: flex; flex-wrap: wrap; gap: 22px; flex: 1 1 auto; font-size: 14px">
+<a href="workbench.html" style="color: #FFFFFF; text-decoration: none; font-weight: 600">Review queue</a>
+<a href="workbench.html" style="color: #B7C4D2; text-decoration: none">Companies</a>
+<a href="workbench.html" style="color: #B7C4D2; text-decoration: none">Methodology versions</a>
+<a href="workbench.html" style="color: #B7C4D2; text-decoration: none">Snapshots</a>
+<a href="workbench.html" style="color: #B7C4D2; text-decoration: none">Audit log</a>
+</nav>
+<div style="font-size: 14px; color: #B7C4D2">Signed in as <strong style="color: #FFFFFF">Analyst B</strong> · checker</div>
+</div>
+</header>
+
+<section style="max-width: 1320px; margin: 0 auto; padding: 36px 32px 20px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; color: #3E4C5C">Methodology v1.0 · approved by the Shariah board [date]</div>
+<h1 style="margin: 0; font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 36px; letter-spacing: -0.01em">Q1 2028 snapshot · JSE Shariah Top 40</h1>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; align-items: flex-end">
+<button type="button" disabled style="min-height: 46px; padding: 12px 20px; border-radius: 2px; border: none; background: #C9D3CF; color: #3E4C5C; font: 600 15px 'Montserrat', system-ui, sans-serif">Freeze and publish snapshot</button>
+<span style="font-size: 13px; color: #3E4C5C">Needs every result checked and the board sample signed off</span>
+</div>
+</section>
+
+<section style="max-width: 1320px; margin: 0 auto; padding: 0 32px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<div style="background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; color: #3E4C5C">Prepared (maker)</div><div style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 24px">40 / 40</div><div role="img" aria-label="100 percent" style="height: 6px; background: #E8EEF4; border-radius: 999px; overflow: hidden"><div style="width: 100%; height: 100%; background: #1E2E3D"></div></div></div>
+<div style="background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; color: #3E4C5C">Checked (checker)</div><div style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 24px">34 / 40</div><div role="img" aria-label="85 percent" style="height: 6px; background: #E8EEF4; border-radius: 999px; overflow: hidden"><div style="width: 85%; height: 100%; background: #1E2E3D"></div></div></div>
+<div style="background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; color: #3E4C5C">Board sample reviewed</div><div style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 24px">6 / 8</div><div role="img" aria-label="75 percent" style="height: 6px; background: #E8EEF4; border-radius: 999px; overflow: hidden"><div style="width: 75%; height: 100%; background: #6E88A6"></div></div></div>
+<div style="background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; color: #3E4C5C">Returned to maker</div><div style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 24px">1</div><div style="font-size: 12px; color: #3E4C5C">Figures don't match the source page</div></div>
+</section>
+
+<section style="max-width: 1320px; margin: 0 auto; padding: 0 32px 72px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div style="flex: 999 1 620px; min-width: 0; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; overflow-x: auto">
+<table class="t" style="width: 100%; min-width: 620px; font-size: 14px">
+<thead>
+<tr>
+<th scope="col" style="width: 30%; text-align: left">Share</th>
+<th scope="col" style="width: 18%; text-align: left">Proposed</th>
+<th scope="col" style="width: 16%; text-align: left">Maker</th>
+<th scope="col" style="width: 16%; text-align: left">Checker</th>
+<th scope="col" style="width: 20%; text-align: left">Step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 600; background: #EAF0F6">Karoo Pharma <span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #4E5D6E; font-weight: 500">KRP</span></th>
+<td style="background: #EAF0F6; color: #145C37; font-weight: 600">✓ Compliant</td>
+<td style="background: #EAF0F6">Analyst A</td>
+<td style="background: #EAF0F6">You</td>
+<td style="background: #EAF0F6; font-weight: 600">Awaiting your check</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 600">Tafelberg Telecom <span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #4E5D6E; font-weight: 500">TBT</span></th>
+<td style="color: #7A4A05; font-weight: 600">◷ Under review</td>
+<td>Analyst A</td>
+<td>You</td>
+<td>Awaiting your check</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 600">Sabie Forestry <span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #4E5D6E; font-weight: 500">SFP</span></th>
+<td style="color: #9A1C12; font-weight: 600">✕ Non-compliant</td>
+<td>Analyst A</td>
+<td>Analyst B</td>
+<td>In board sample</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 600">Garden Route Property <span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #4E5D6E; font-weight: 500">GRP</span></th>
+<td style="color: #7A4A05; font-weight: 600">◷ Under review</td>
+<td>You</td>
+<td>Analyst A</td>
+<td>Awaiting check</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 600">Vaal Industrial <span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #4E5D6E; font-weight: 500">VIH</span></th>
+<td style="color: #145C37; font-weight: 600">✓ Compliant</td>
+<td>Analyst A</td>
+<td><br></td>
+<td style="color: #9A1C12; font-weight: 600">Returned to maker</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 600">Highveld Bank <span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #4E5D6E; font-weight: 500">HVB</span></th>
+<td style="color: #9A1C12; font-weight: 600">✕ Non-compliant</td>
+<td>Analyst A</td>
+<td>Analyst B</td>
+<td style="color: #145C37">Checked</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<aside style="flex: 1 1 400px; min-width: 0; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline">
+<h2 style="margin: 0; font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 22px">Check: Karoo Pharma</h2>
+<span style="font-size: 13px; color: #3E4C5C">Prepared by Analyst A</span>
+</div>
+<div style="font-size: 14px; color: #3E4C5C">Source: annual financial statements, 30 June 2027</div>
+<div style="display: flex; flex-direction: column; border: 1px solid #E8EEF4; border-radius: 2px; font-size: 14px">
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; border-bottom: 1px solid #E8EEF4"><span>Interest-bearing debt</span><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums">R11.6bn · p. 47</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; border-bottom: 1px solid #E8EEF4"><span>Interest-bearing deposits</span><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums">R7.6bn · p. 45</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; border-bottom: 1px solid #E8EEF4"><span>Prohibited income</span><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums">R41.2m · p. 52</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; border-bottom: 1px solid #E8EEF4"><span>Total income</span><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums">R2.58bn · p. 12</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px"><span>Market cap, all listings</span><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums">R93.4bn · licensed</span></div>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Checker's note<textarea rows="3" style="padding: 10px 12px; border: 1px solid #B7C4D2; border-radius: 2px; font: 400 14px 'Montserrat', system-ui, sans-serif; resize: vertical"></textarea></label>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<button class="press" type="button" style="min-height: 44px; padding: 10px 18px; border-radius: 2px; border: none; background: #1E2E3D; color: #FFFFFF; font: 600 14px 'Montserrat', system-ui, sans-serif; cursor: pointer">Approve check</button>
+<button class="press" type="button" style="min-height: 44px; padding: 10px 18px; border-radius: 2px; border: 1px solid #9A1C12; background: #FFFFFF; color: #9A1C12; font: 600 14px 'Montserrat', system-ui, sans-serif; cursor: pointer">Return to maker</button>
+</div>
+<div style="background: #FDF0D5; color: #5C3804; border-radius: 2px; padding: 12px 14px; font-size: 13px; line-height: 1.5">You prepared Garden Route Property, so you can't check it. The database refuses a checker who is also the maker.</div>
+<div style="border-top: 1px solid #E8EEF4; padding-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: #3E4C5C; font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+<span>09:41 Analyst A prepared KRP under v1.0</span>
+<span>09:12 Analyst B returned VIH: total income p. 12 ≠ entry</span>
+<span>08:55 Board scholar signed off sample item 6 of 8</span>
+</div>
+</aside>
+</section>
+</div>
+</body>
+</html>

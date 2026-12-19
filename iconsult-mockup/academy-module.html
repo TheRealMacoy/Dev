@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CPD Academy – Module 3</title>
+<link rel="icon" href="assets/iconsult-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F2F5F9}
+a{color:#38567F}a:hover{color:#0B1119}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{padding:14px 18px;border-bottom:1px solid #E8EEF4;vertical-align:middle}
+.t thead th{font-size:13px;font-weight:600;color:#3E4C5C;background:#F2F5F9;text-transform:uppercase;letter-spacing:0.04em}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:none}
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1)}
+a{transition:color 150ms ease}
+.press{transition:transform 160ms var(--ease-out),opacity 150ms ease,background-color 150ms ease,border-color 150ms ease}
+.press:active{transform:scale(0.97)}
+.chip{transition:background-color 150ms ease,color 150ms ease,border-color 150ms ease,transform 160ms var(--ease-out)}
+.chip:active{transform:scale(0.97)}
+.arr{display:inline-block;transition:transform 200ms var(--ease-out)}
+:focus-visible{outline:2px solid #38567F;outline-offset:3px}
+header :focus-visible,footer :focus-visible,.on-dark :focus-visible{outline-color:#F2F5F9}
+input,select,textarea{transition:border-color 150ms ease,box-shadow 150ms ease}
+input:not([type=checkbox]):focus,select:focus,textarea:focus{outline:none;border-color:#38567F !important;box-shadow:0 0 0 3px rgba(56,86,127,0.2)}
+@media (hover:hover) and (pointer:fine){
+.press:hover{opacity:0.88}
+header nav a:hover,header a[href]:not(.press):hover,footer a:hover{color:#FFFFFF !important}
+a:hover .arr{transform:translateX(3px)}
+}
+header nav a[aria-current=page]{color:#FFFFFF !important;box-shadow:inset 0 -2px 0 #FFFFFF}
+.rise{animation:rise 560ms var(--ease-out) var(--d,0ms) backwards}
+.rise-s{animation:rise-s 480ms var(--ease-out) var(--d,0ms) backwards}
+.fade-in{animation:fade 400ms ease var(--d,0ms) backwards}
+.enter{animation:enter 320ms var(--ease-out) var(--d,0ms) backwards}
+.reveal{animation:reveal 640ms var(--ease-in-out) var(--d,0ms) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes rise-s{from{opacity:0;transform:translateY(6px)}}
+@keyframes enter{from{opacity:0;transform:translateY(8px) scale(0.98)}}
+@keyframes reveal{from{clip-path:inset(0 100% 0 0)}}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+.rise,.rise-s,.enter,.fade-in{animation:fade 200ms ease backwards}
+.reveal{animation:none}
+.press:active,.chip:active{transform:none}
+a:hover .arr{transform:none}
+}
+</style>
+</head>
+<body>
+<div style="font-family: 'Montserrat', system-ui, sans-serif; color: #0E1620; background: #F2F5F9; min-height: 100vh">
+<header style="background: #0B1119; color: #F2F5F9">
+<div style="max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
+<a href="/" style="display: flex; align-items: center; gap: 10px; color: #F2F5F9; text-decoration: none; font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 20px">
+<img src="assets/iconsult-logo.png" alt="iConsult Africa, ethical and responsible advisory" style="height: 48px; width: auto; display: block">
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; flex: 1 1 auto; font-size: 15px">
+<a aria-current="page" href="academy-catalogue.html" style="color: #B7C4D2; text-decoration: none; text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; font-weight: 600; padding: 12px 0">CPD Academy</a>
+<a href="screening-report.html" style="color: #B7C4D2; text-decoration: none; text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; font-weight: 600; padding: 12px 0">Shariah Screening</a>
+<a href="pricing.html" style="color: #B7C4D2; text-decoration: none; text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; font-weight: 600; padding: 12px 0">Pricing</a>
+<a href="pricing.html" style="color: #B7C4D2; text-decoration: none; text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; font-weight: 600; padding: 12px 0">For institutions</a>
+</nav>
+<div style="display: flex; gap: 12px; align-items: center">
+<a href="academy-dashboard.html" style="color: #B7C4D2; text-decoration: none; padding: 12px 8px; text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; font-weight: 600">Sign in</a>
+<a class="press" href="academy-catalogue.html" style="background: #FFFFFF; color: #0B1119; text-decoration: none; font-weight: 700; padding: 12px 18px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.06em; font-size: 13px">Start learning</a>
+</div>
+</div>
+</header>
+
+
+<section style="background: #FFFFFF; border-bottom: 1px solid #D5DEE8">
+<div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 56px; display: flex; flex-direction: column; gap: 28px">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #4E5D6E; display: flex; gap: 8px; flex-wrap: wrap">
+<a href="academy-catalogue.html">CPD Academy</a><span aria-hidden="true">/</span><span>Module 3</span>
+</nav>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-size: 13px; font-weight: 600; background: #E3F2E8; color: #145C37; padding: 5px 12px; border-radius: 999px">FPI-accredited</span>
+<span style="font-size: 13px; font-weight: 600; background: #E8EEF4; color: #26323F; padding: 5px 12px; border-radius: 999px">Shariah board reviewed</span>
+<span style="font-size: 13px; font-weight: 600; background: #E8EEF4; color: #26323F; padding: 5px 12px; border-radius: 999px">Self-paced</span>
+</div>
+<h1 style="margin: 0; font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.08; letter-spacing: -0.02em">Shariah investing and fund selection</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3E4C5C; max-width: 680px">Learn how AAOIFI Shari'ah Standard No. 21 screens listed shares, how purification works per holding, and how to compare Shariah funds for your clients, in South African context.</p>
+<dl style="margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><dt style="font-size: 13px; color: #4E5D6E">CPD hours</dt><dd style="margin: 0; font-weight: 600; font-size: 17px">3 verifiable</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><dt style="font-size: 13px; color: #4E5D6E">FPI activity no.</dt><dd style="margin: 0; font-weight: 600; font-size: 17px">[FPI number]</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><dt style="font-size: 13px; color: #4E5D6E">Assessment</dt><dd style="margin: 0; font-weight: 600; font-size: 17px">20 questions, 70% pass</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><dt style="font-size: 13px; color: #4E5D6E">Access</dt><dd style="margin: 0; font-weight: 600; font-size: 17px">12 months</dd></div>
+</dl>
+</div>
+<aside style="flex: 1 1 320px; min-width: 0; background: #F2F5F9; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 40px; font-weight: 700">R950</div>
+<div style="font-size: 14px; color: #3E4C5C">Including VAT · US$99 outside Africa</div>
+<a class="press" href="academy-dashboard.html" style="background: #1E2E3D; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 14px 20px; border-radius: 2px; text-align: center">Buy this module</a>
+<a class="press" href="academy-catalogue.html" style="border: 1px solid #1E2E3D; color: #1E2E3D; text-decoration: none; font-weight: 600; font-size: 16px; padding: 13px 20px; border-radius: 2px; text-align: center">Get all four for R1,950</a>
+<div style="font-size: 13px; color: #4E5D6E; line-height: 1.5">Secure hosted checkout. One account per learner, as FPI requires for verifiable CPD.</div>
+</aside>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 56px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; gap: 12px"><span style="width: 40px; height: 40px; flex: none; border-radius: 4px; background: #1E2E3D; display: inline-flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path><path d="M8 7h7"></path></svg></span><h2 style="margin: 0; font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 30px">What the module covers</h2></div>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px">
+<li style="display: flex; gap: 18px; padding: 20px 24px; border-bottom: 1px solid #E8EEF4"><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #1E2E3D; font-size: 14px; padding-top: 2px">1</span><div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 17px">Why screening exists</div><div style="font-size: 15px; color: #3E4C5C">Riba, prohibited activity and what a share actually represents. 25 min</div></div></li>
+<li style="display: flex; gap: 18px; padding: 20px 24px; border-bottom: 1px solid #E8EEF4"><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #1E2E3D; font-size: 14px; padding-top: 2px">2</span><div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 17px">The AAOIFI SS 21 tests, clause by clause</div><div style="font-size: 15px; color: #3E4C5C">Business activity, the 30% debt and deposit limits and the 5% income limit. 40 min</div></div></li>
+<li style="display: flex; gap: 18px; padding: 20px 24px; border-bottom: 1px solid #E8EEF4"><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #1E2E3D; font-size: 14px; padding-top: 2px">3</span><div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 17px">Purification per holding</div><div style="font-size: 15px; color: #3E4C5C">Clause 3/4/6 worked through with JSE examples, and why the dividend shortcut falls short. 35 min</div></div></li>
+<li style="display: flex; gap: 18px; padding: 20px 24px; border-bottom: 1px solid #E8EEF4"><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #1E2E3D; font-size: 14px; padding-top: 2px">4</span><div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 17px">Indices, ETFs and screening differences</div><div style="font-size: 15px; color: #3E4C5C">Why a share can sit in the FTSE/JSE Shariah index and still fail the AAOIFI screen. 30 min</div></div></li>
+<li style="display: flex; gap: 18px; padding: 20px 24px; border-bottom: 1px solid #E8EEF4"><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #1E2E3D; font-size: 14px; padding-top: 2px">5</span><div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 17px">Selecting Shariah funds for clients</div><div style="font-size: 15px; color: #3E4C5C">Fund boards, fact sheets and the FAIS line between information and advice. 40 min</div></div></li>
+<li style="display: flex; gap: 18px; padding: 20px 24px"><span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #1E2E3D; font-size: 14px; padding-top: 2px">6</span><div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 17px">Assessment and certificate</div><div style="font-size: 15px; color: #3E4C5C">20 questions. Pass to receive your certificate and log your hours. 30 min</div></div></li>
+</ol>
+</div>
+
+<aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38567F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg><div style="font-size: 13px; color: #38567F; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase">Your author</div></div>
+<div style="display: flex; gap: 14px; align-items: center">
+<div data-picture-slot style="width: 64px; height: 64px; border-radius: 999px; background: #B7C4D2; color: #3E4C5C; font-size: 11px; display: flex; align-items: center; justify-content: center; text-align: center">Photo</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="font-weight: 600; font-size: 17px">[Author name]</div>
+<div style="font-size: 14px; color: #3E4C5C">INCEIF alumnus · Cape Town</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E4C5C">[Short bio: experience in Shariah investing and fund selection.]</p>
+<div style="font-size: 13px; color: #4E5D6E; line-height: 1.5">Faculty declare any employer that is a fund manager, bank or takaful operator. Modules never promote an employer's products.</div>
+</div>
+<div style="background: #0B1119; color: #F2F5F9; border-radius: 4px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9DB2C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg><div style="font-size: 13px; color: #9DB2C7; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase">Shariah review</div></div>
+<div style="font-size: 16px; line-height: 1.55">Reviewed by a member of the independent Shariah board before release.</div>
+<div style="font-size: 14px; color: #B7C4D2; line-height: 1.5">Reviewer: [Board scholar] · Reviewed [date] · Next review due within two years</div>
+</div>
+</aside>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 0 32px 96px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; gap: 12px"><span style="width: 40px; height: 40px; flex: none; border-radius: 4px; background: #1E2E3D; display: inline-flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"></circle><path d="M8.5 13.5L7 21l5-2.5 5 2.5-1.5-7.5"></path></svg></span><h2 style="margin: 0; font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 30px">Your certificate</h2></div>
+<div style="background: #FFFFFF; box-shadow: 0 0 0 1px rgba(14,22,32,0.08), 0 1px 2px rgba(14,22,32,0.04), 0 6px 16px rgba(14,22,32,0.05); border-radius: 4px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end; max-width: 880px; box-sizing: border-box">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0; flex: 1 1 400px">
+<div style="font-size: 13px; color: #4E5D6E; letter-spacing: 0.08em; text-transform: uppercase">Certificate of CPD completion</div>
+<div style="font-family: 'Montserrat', system-ui, sans-serif; font-weight: 800; font-size: 28px; font-weight: 700">[Learner name], CFP®</div>
+<div style="font-size: 16px; color: #26323F">Shariah investing and fund selection · 3 verifiable CPD hours</div>
+<div style="font-size: 14px; color: #3E4C5C">FPI activity no. [FPI number] · Completed [date]</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #3E4C5C">
+<span>Verify at</span>
+<span style="font-family: 'Montserrat', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #1E2E3D">iconsult.africa/verify/7KQ-29F</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; color: #4E5D6E">Records of your hours and assessment are kept for at least five years.</p>
+</section>
+
+<footer style="background: #16222E; color: #B7C4D2">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 32px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; justify-content: space-between; align-items: flex-start">
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start; max-width: 360px">
+<img src="assets/iconsult-logo.png" alt="iConsult Africa, ethical and responsible advisory" style="height: 64px; width: auto; display: block">
+<p style="margin: 0; font-size: 14px; line-height: 1.6">Shariah compliance and Islamic finance advisory. Cape Town and London.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 64px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #9DB2C7">Academy</div>
+<a href="academy-catalogue.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">CPD modules</a>
+<a href="academy-dashboard.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">My learning</a>
+<a href="academy-module.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">Verify a certificate</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #9DB2C7">Screening</div>
+<a href="screening-report.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">Quarterly summary</a>
+<a href="pricing.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">Pricing</a>
+<a href="pricing.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">For institutions</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #9DB2C7">Governance</div>
+<a href="pricing.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">Methodology</a>
+<a href="pricing.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">Shariah board</a>
+<a href="pricing.html" style="color: #B7C4D2; text-decoration: none; font-size: 14px; padding: 4px 0">Privacy (POPIA)</a>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #2A3A4A; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; font-size: 13px; line-height: 1.6; color: #9DB2C7">
+<p style="margin: 0; max-width: 760px">Screening results are the outcome of an approved AAOIFI methodology applied to published financial statements. They are not an individual fatwa and not financial advice. We never ask for your religion.</p>
+<span>© 2027 iConsult Africa</span>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>
